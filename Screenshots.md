@@ -4,6 +4,8 @@ They say a picture is worth a thousand words. Here are some screenshots of Quick
 
 The main window. It is designed to be simple and uncluttered.
 
+The status bar fields at the bottom show (from left to right): status messages, current encoding, edit mode, cursor position, and whether the current editor text has been modified.
+
 ![The main window](images/qe_main.png)
 
 ***
