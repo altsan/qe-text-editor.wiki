@@ -9,3 +9,5 @@ QE was mainly written with OS/2 users (such as myself) in mind. As such, it is d
 Naturally, being written in Qt4, anti-aliased text is now available, which is increasingly important on modern high-resolution displays.
 
 QE should be easy to build on other platforms that support Qt, not just OS/2. 
+
+[[images/qe_main.png]]
