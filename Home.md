@@ -10,4 +10,8 @@ Naturally, being written in Qt4, anti-aliased text is now available, which is in
 
 QE should be easy to build on other platforms that support Qt, not just OS/2. 
 
+See the [releases](https://github.com/altsan/quick-text-editor/releases) page for downloads.
+
+***
+
 [[images/qe_main.png]]
