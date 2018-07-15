@@ -1,4 +1,4 @@
-QE, or "Quick Text Editor", is intended to be a simple but functional viewer and editor for text files.
+QE is intended to be a simple but functional viewer and editor for text files.
 
 The philosophy behind QE is simple: sometimes people want to _quickly_ read or edit a text file. At such times, they don't need a code editor with advanced development features (and possibly hefty startup times), or a complicated user interface that clutters up the screen or gets in the way.
 
@@ -11,6 +11,8 @@ Naturally, being written in Qt4, anti-aliased text is now available, which is in
 QE should be easy to build on other platforms that support Qt, not just OS/2. 
 
 See the [releases](https://github.com/altsan/quick-text-editor/releases) page for downloads.
+
+**Note:** The name 'QE' was chosen for continuity with 'AE', 'EE', and other basic OS/2 text editors. It is not officially an acronym for anything specific. During early development I referred to QE as a "quick text editor" (which you can still see in the name of the GitHub repo), but that was never really intended as its official name. (If a backronym is needed, 'quintessential editor' seems to me to be as good a choice as any.)
 
 ***
 
