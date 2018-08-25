@@ -8,7 +8,7 @@ QE was mainly written with OS/2 users (such as myself) in mind. As such, it is d
 
 Naturally, being written in Qt4, anti-aliased text is now available, which is increasingly important on modern high-resolution displays.
 
-QE should be easy to build on other platforms that support Qt, not just OS/2. 
+It also means that QE can easily be built on other platforms that support Qt4. Besides OS/2, binaries are also available for Windows (32-bit) and Linux.
 
 See the [releases](https://github.com/altsan/quick-text-editor/releases) page for downloads.
 
@@ -17,3 +17,5 @@ See the [releases](https://github.com/altsan/quick-text-editor/releases) page fo
 ***
 
 [[images/qe_main.png]]
+
+[More screenshots.](../Screenshots)
