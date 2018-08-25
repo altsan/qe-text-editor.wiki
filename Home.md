@@ -18,4 +18,4 @@ See the [releases](https://github.com/altsan/quick-text-editor/releases) page fo
 
 [[images/qe_main.png]]
 
-[More screenshots.](../Screenshots)
+[More screenshots](Screenshots)
