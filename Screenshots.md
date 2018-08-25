@@ -15,7 +15,7 @@ The Find and Replace dialogs. They support plain text with optional case sensiti
 ![The Find dialog](images/qe_find.png) 
 ![The Replace dialog](images/qe_replace.png)
 
-Note that the Replace dialog can be used for simple find operations just like the Find dialog; the difference is that the Find dialog has an option to automatically close after searching, whereas the Replace dialog always stays open unless Replace All is used.
+Note that the Replace dialog can be used for simple find operations in the same way as the Find dialog. (However, the Find dialog can be configured to close automatically after the search, whereas the Replace dialog always stays open unless Replace All is used.)
 
 ***
 
