@@ -12,7 +12,7 @@ It also means that QE can easily be built on other platforms that support Qt4. B
 
 See the [releases](https://github.com/altsan/quick-text-editor/releases) page for downloads.
 
-**Note:** The name 'QE' was chosen for continuity with 'AE', 'EE', and other basic OS/2 text editors. It is not officially an acronym for anything specific. During early development I referred to QE as a "quick text editor" (which you can still see in the name of the GitHub repo), but that was never really intended as its official name. (If a backronym is needed, 'quintessential editor' seems to me to be as good a choice as any.)
+**Note:** The name 'QE' was chosen for continuity with 'AE', 'EE', and other basic OS/2 text editors. It is not officially an acronym for anything specific. During early development I referred to QE as a "quick text editor" (artifacts of which you might still see here and there), but that was never really intended as its official name. (If a backronym for QE is needed, 'quintessential editor' seems to me to be as good a choice as any.)
 
 ***
 
